@@ -1,3 +1,3 @@
 # Ma-Co
 
-Redirects to https://04d54184.ma-co.pages.dev/
+Redirects to https://222ddad9.ma-co.pages.dev/
